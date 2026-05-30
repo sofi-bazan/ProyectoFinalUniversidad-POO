@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sistema Universitario</title>
+  <link rel="stylesheet" href="/css/styles.css">
+</head>
+<body>
+
+<!-- SIDEBAR -->
+<nav class="sidebar">
+  <div class="sidebar-logo">UniversidadApp</div>
+  <div class="nav-section">Entidades</div>
+  <div class="nav-item active" onclick="loadSection('universidades')" id="nav-universidades">Universidades</div>
+  <div class="nav-item" onclick="loadSection('estudiantes')" id="nav-estudiantes">Estudiantes</div>
+  <div class="nav-item" onclick="loadSection('docentes')" id="nav-docentes">Personal Docente</div><div class="nav-item" onclick="loadSection('proyectos')" id="nav-proyectos">Proyectos de Grado</div>
+  <div class="nav-item" onclick="loadSection('soluciones')" id="nav-soluciones">Soluciones</div>
+  <div class="nav-item" onclick="loadSection('resultados')" id="nav-resultados">Resultados</div>
+  <div class="nav-item" onclick="loadSection('ejecuciones')" id="nav-ejecuciones">Ejecuciones</div>
+</nav>
+
+<!-- MAIN -->
+<main class="main" id="main-content">
+  <div class="loading"><div class="spinner"></div>Cargando...</div>
+</main>
+
+<!-- MODAL -->
+<div class="modal-overlay" id="modal-overlay">
+  <div class="modal" id="modal">
+    <div class="modal-title" id="modal-title">Nueva entidad</div>
+    <div id="modal-body"></div>
+    <div class="modal-actions">
+      <button class="btn btn-ghost" onclick="closeModal()">Cancelar</button>
+      <button class="btn btn-primary" onclick="submitForm()">Guardar</button>
+    </div>
+  </div>
+</div>
+
+<!-- TOASTS -->
+<div class="toast-container" id="toast-container"></div>
+
+<script src="/js/app.js"></script>
+</body>
+</html>
